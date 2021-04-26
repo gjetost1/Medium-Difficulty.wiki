@@ -13,6 +13,7 @@ Features to be implemented:
 * Stories will have a user.
 * Authorized users can edit/delete their stories.
 * Stories will have category tags.
+* Published stories will have unique URL.
 
 ### 3. Medium-DifficultyLikes like stories
 * Stories have a like counter.
