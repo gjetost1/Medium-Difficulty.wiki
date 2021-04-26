@@ -3,36 +3,54 @@ Medium-Difficulty, a Medium clone, is a website for users to share, create stori
 
 Features to be implemented:
 ### 1. New account creation, log in, log out, and guest/demo login
-* Users can sign up, log in, and log out.
-* Users can follow a category.
-* Users can view feed.
-* Users can like stories.
-* Users can comment on stories.
+* Sign up redirects user to the sign up page.
+* Log in redirects user to their unique user page.
+* Log out redirects user to root/splash page.
 
-### 2. Medium-DifficultyStories create stories
+* Once logged in:
+  * Users can follow a category.
+  * Users can view feed.
+  * Users can like stories.
+  * Users can comment on stories.
+  * Users can create stories.
+  * Users can read stories.
+  * Users can edit their stories.
+  * Users can delete stories.
+
+### 2. Create stories
+* If logged in, clicking a story leads to story page.
+* If not logged in, redirect to sign up/ login page
+* Create story redirects to create story page.
+* Create story page allows user to:
+  * Create story (publish)
+  * Edit story
+  * Delete story
 * Stories will have a user.
-* Authorized users can edit/delete their stories.
 * Stories will have category tags.
 * Published stories will have unique URL.
 
-### 3. Medium-DifficultyLikes like stories
+### 3.Like stories
+* Liking a story does not redirect.
+* Liking a story adds to unique like counter.
+* Liking an already liked story removes a users like.
 * Stories have a like counter.
 * Users can like any story.
 * When a user likes a story, it is public.
 * Likes sorted chronologically.
 
-### 4. Medium-DifficultyFollows follow topics
+### 4. Follow topics
+
 * Topics are linked to stories.
 * Topics can have recommended users (high occurrence of topics in user stories).
 * Topics are unique.
 * Topics are listed by user once written by user.
 
-### 5. Medium-DifficultyFeeds shows feeds
+### 5. Shows feeds
 * Feeds can be sorted by:
   * Trending (recent # reads)
   * Popularity (Likes,comments,reads)
   * Topic (single or multiple)
   
 
-### 6. Medium-DifficultyBookmarks bookmarks stories
+### 6. BONUS Bookmarks stories
 * Button saves stories to a bookmark pages
