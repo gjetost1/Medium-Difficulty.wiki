@@ -3,6 +3,7 @@ Medium-Difficulty, a Medium clone, is a website for users to share, create stori
 
 Features to be implemented:
 ### 1. New account creation, log in, log out, and guest/demo login
+..*
 ### 2. Medium-DifficultyStories create stories
 ### 3. Medium-DifficultyLikes like stories
 ### 4. Medium-DifficultyFollows follow topics
