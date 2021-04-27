@@ -6,6 +6,7 @@ Features to be implemented:
 * Sign up redirects user to the sign up page.
 * Log in redirects user to their unique user page.
 * Log out redirects user to root/splash page.
+* All users can read stories.
 
 * Once logged in:
   * Users can follow a category.
