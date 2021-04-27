@@ -6,7 +6,7 @@ Features to be implemented:
 * Sign up redirects user to the sign up page.
 * Log in redirects user to their unique user page.
 * Log out redirects user to root/splash page.
-* All users can read stories.
+* All visitors(users and non-users) can read stories.
 
 * Once logged in:
   * Users can follow a category.
@@ -19,17 +19,20 @@ Features to be implemented:
   * Users can delete stories.
 
 ### 2. Create stories
-* If logged in, clicking a story leads to story page.
+* If logged in, clicking personal story leads to users story page.
 * If not logged in, redirect to sign up/ login page
 * Create story redirects to create story page.
+
 * Create story page allows user to:
-  * Create story (publish)
+  * Create story 
   * Edit story
   * Delete story
+  * Publish
+
 * Story page allows user(owner) to:
   * Edit story
   * Delete story
-* Stories will have a user.
+* Stories will have a user(owner).
 * Stories will have category tags.
 * Published stories will have unique URL.
 
