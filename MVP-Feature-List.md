@@ -26,6 +26,9 @@ Features to be implemented:
   * Create story (publish)
   * Edit story
   * Delete story
+* Story page allows user(owner) to:
+  * Edit story
+  * Delete story
 * Stories will have a user.
 * Stories will have category tags.
 * Published stories will have unique URL.
@@ -36,7 +39,7 @@ Features to be implemented:
 * Liking an already liked story removes a users like.
 * Stories have a like counter.
 * Users can like any story.
-* When a user likes a story, it is public.
+* When a user likes a story, it is public (users are displayed).
 * Likes sorted chronologically.
 
 ### 4. Follow topics
