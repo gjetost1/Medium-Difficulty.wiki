@@ -40,6 +40,8 @@ Features to be implemented:
 
 ### 3.Like stories
 * Liking a story does not redirect.
+  * Only available to logged in users.
+
 * Liking a story adds to unique like counter.
 * Liking an already liked story removes a users like.
 * Stories have a like counter.
@@ -47,7 +49,7 @@ Features to be implemented:
 * When a user likes a story, it is public (users are displayed).
 * Likes sorted chronologically.
 
-### 4. Follow topics
+### 4. Follow Users
 
 * Topics are linked to stories.
 * Topics can have recommended users (high occurrence of topics in user stories).
@@ -56,10 +58,14 @@ Features to be implemented:
 
 ### 5. Shows feeds
 * Feeds can be sorted by:
-  * Trending (recent # reads)
-  * Popularity (Likes,comments,reads)
+  * Trending (recent number of reads)
+   *
+  * Popularity (Likes, comments, reads)
+   *
   * Topic (single or multiple)
-  
+### 6. Comments
+* Users 
 
-### 6. BONUS Bookmarks stories
+### 7. BONUS Bookmarks stories
 * Button saves stories to a bookmark pages
+### 8.
