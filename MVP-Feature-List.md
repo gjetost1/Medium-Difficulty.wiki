@@ -25,13 +25,14 @@ Features to be implemented:
 
 * Create story page allows user to:
   * Create story 
-  * Edit story
-  * Delete story
   * Publish
 
 * Story page allows user(owner) to:
   * Edit story
   * Delete story
+  * Save 
+  * Publish
+
 * Stories will have a user(owner).
 * Stories will have category tags.
 * Published stories will have unique URL.
