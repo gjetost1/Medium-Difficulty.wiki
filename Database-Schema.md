@@ -1,10 +1,1 @@
-database template
-### `users`
-
-| column name   | data type     |     details       |
-| ------------- |:-------------:|:-----------------:|
-| id            | Serial        |  Primary Key      |
-| username      | STRING(20)    |   unique          |
-| hashedpassword| STRING.BINARY |                   |
-
-* index on `email, unique: true`
+![](![Medium Difficulty](https://user-images.githubusercontent.com/73906585/116485246-54e3d700-a850-11eb-9a90-96536b4b3138.png))
