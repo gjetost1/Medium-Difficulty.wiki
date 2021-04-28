@@ -57,6 +57,8 @@ Features to be implemented:
 * USERS can follow AUTHORS.
 * If visitors try to follow author, redirect to user signup.
 
+*Authors can see how many users follow them, and the identities of those users.
+
 
 
 ### 5. Shows feeds
