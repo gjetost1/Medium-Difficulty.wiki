@@ -3,8 +3,8 @@ database template
 
 | column name   | data type     |     details       |
 | ------------- |:-------------:|:-----------------:|
-| col 3 is      | right-aligned | $1600             |
-| col 2 is      | centered      |   $12             |
-| zebra stripes | are neat      |    $1             |
+| id            | Serial        |  Primary Key      |
+| username      | STRING(20)    |   unique          |
+| hashedpassword| STRING.BINARY |                   |
 
 * index on `email, unique: true`
