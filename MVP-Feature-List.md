@@ -12,11 +12,11 @@ Features to be implemented:
   * Users can follow a category.
   * Users can view feed.
   * Users can like stories.
-  * Users can comment on stories.
+  * Users can comment on stories
   * Users can create stories.
   * Users can read stories.
   * Users can edit their stories.
-  * Users can delete stories.
+  * Users can delete their stories.
 
 ### 2. Create stories
 * If logged in, clicking personal story leads to users story page.
@@ -24,8 +24,9 @@ Features to be implemented:
 * Create story redirects to create story page.
 
 * Create story page allows user to:
-  * Create story 
-  * Publish
+  * Create(write)story 
+  * Use tags to categorize article 
+  * Publish(redirects user to story page) 'purgatory page'.
 
 * Story page allows user(owner) to:
   * Edit story
