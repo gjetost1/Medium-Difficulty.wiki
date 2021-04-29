@@ -1,1 +1,4 @@
-![](![Medium Difficulty](https://user-images.githubusercontent.com/73906585/116485246-54e3d700-a850-11eb-9a90-96536b4b3138.png))
+![Medium Difficulty](https://user-images.githubusercontent.com/77173456/116523308-f425c000-a88a-11eb-9656-90d389f94af9.png)
+
+### SCHEMA
+
