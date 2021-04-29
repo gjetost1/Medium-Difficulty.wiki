@@ -15,4 +15,103 @@
 |created_at| datetime| now(), not null|
 |updated_at| datetime| now(), not null|
 
-* references 
+### stories
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|title| varchar(30)| not null|
+|story| text| not null|
+|liked| int||
+|views|int||
+|author_id| int| not null|
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* author_id references `users.id`
+
+### folowers
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+| follower_userid| int| not null|
+| following_userid| int| not null|
+| followedDate| datetime| not null|
+| unfollowedDate| datetime| not null|
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* follower_userid references `users.id`
+* folowing_userid references `users.id`
+
+### comments
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|comment| text||
+|edited| boolean||
+|user_id| int| not null|
+|story_id|int| not null|
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* user_id references `users.id`
+* story_idreferences `stories.id`
+
+### likes
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|user_id| int| not null|
+|stories_id| int| not null|
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* user_id references `users.id`
+* story_idreferences `stories.id`
+
+### tags
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|stories_id| int| not null|
+|topics_id OR categories_id| int| not null|
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* stories_id references `stories.id`
+* topics_id references `topics.id` OR categories_id references `categories.id`
+
+### categories
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|category| varchar(30)||
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+
+# Bonuses
+
+### bookmarks
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|user_id| int| not null|
+|stories_id| int| not null|
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* user_id references `user.id`
+* stories_id references `stories.id`
+
+### topics
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|topic| varchar(30||
+|category_id| int||
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* category_id references `categories.id`
+
