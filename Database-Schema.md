@@ -117,7 +117,7 @@
 
 
 
-# dbdiagram.io code
+# dbdiagram.io
 table users{
   id int [pk, increment]
   username varchar(20) [not null]
