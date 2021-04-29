@@ -1,5 +1,3 @@
-
-
 # /login
   ### Log in Page
   ## This page will display a form where an existing user can log in.
@@ -23,9 +21,18 @@
 
 # /Story
   ### Story Page
-  ## This page will display the story page, including likes.
+  ## This page will display the story page, including likes and comments.
     GET /Story
     POST /Story
+
+
+BONUS
+# /Categories
+  ### Categories Page
+  ## This page will display the categories page, split up by topics
+    GET /Categories
+
+
 
 
   
