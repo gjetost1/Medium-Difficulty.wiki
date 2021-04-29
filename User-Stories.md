@@ -27,16 +27,16 @@ Users
 
 Medium Difficulty Stories
 ---
-*As a logged in user, I want to be able to click on a story in my feed and be brought to that story page.
+As a logged in user, I want to be able to click on a story in my feed and be brought to that story page.
   * When I'm on the story page, I want to be able to comment on the story.
   * When I'm on the story page, I want to be able to like a story.
   * When I'm on the story page, I want to be able to click on the author and be brought to that author's user page.
 
 User Pages
 ---
-     As a logged-in user, on an author's user page, I want to be able to follow the author.
-     As a logged-in user, on an author's user page, I want to be able to see the stories an author has written.
-     When I follow an author, I want their stories present in my feed.
-     On my OWN user page, I want to see authors I follow and create/delete/edit stories.
+As a logged-in user, on an author's user page, I want to be able to follow the author.
+  * As a logged-in user, on an author's user page, I want to be able to see the stories an author has written.
+  * When I follow an author, I want their stories present in my feed.
+  * On my OWN user page, I want to see authors I follow and create/delete/edit stories.
 
     
