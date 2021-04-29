@@ -5,10 +5,10 @@
     POST /login
 
 # /Signup 
-### Sign up Page
+  ### Sign up Page
   ## This page will display a form where a new user can sign in.
-   GET /signup
-   POST /signup
+    GET /signup
+    POST /signup
 
 # /Home
   ### Home Page
