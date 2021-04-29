@@ -34,9 +34,9 @@ Medium Difficulty Stories
 
 User Pages
 ---
-    * As a logged-in user, on an author's user page, I want to be able to follow the author.
-    * As a logged-in user, on an author's user page, I want to be able to see the stories an author has written.
-    * When I follow an author, I want their stories present in my feed.
-    * On my OWN user page, I want to see authors I follow and create/delete/edit stories.
+     As a logged-in user, on an author's user page, I want to be able to follow the author.
+     As a logged-in user, on an author's user page, I want to be able to see the stories an author has written.
+     When I follow an author, I want their stories present in my feed.
+     On my OWN user page, I want to see authors I follow and create/delete/edit stories.
 
     
