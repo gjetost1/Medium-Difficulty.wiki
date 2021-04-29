@@ -2,8 +2,17 @@
 
 ### SCHEMA
 
-|users      | data type          | constraints  |
+
+### users
+|column name    | data type          | constraints  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id    | int | primary key, auto increment|
+| username     | varchar(20)    |   not null |
+| hashedPassword | varbinary   |    not null |
+|email | varchar(320) | not null, unique|
+|profileImage| varchar(50)| |
+|role| varchar(10)||
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+
+* references 
