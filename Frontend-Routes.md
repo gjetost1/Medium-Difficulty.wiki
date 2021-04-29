@@ -7,30 +7,34 @@
 # /Signup 
 ### Sign up Page
   ## This page will display a form where a new user can sign in.
+   GET /signup
+   POST /signup
 
 # /Home
   ### Home Page
   ## This page will display the splash page, including a feed.
-    GET /Home
+    GET /home
 
 # /User
   ### User Page
   ## This page will display a user's personal page, including followers.
-    GET /User
-    POST /User
+    GET /user
+    POST /user
 
 # /Story
   ### Story Page
   ## This page will display the story page, including likes and comments.
-    GET /Story
-    POST /Story
+    GET /story
+    POST /story
+    PUT /story
+    DELETE /story
 
 
 BONUS
 # /Categories
   ### Categories Page
   ## This page will display the categories page, split up by topics
-    GET /Categories
+    GET /categories
 
 
 
