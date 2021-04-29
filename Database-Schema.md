@@ -114,3 +114,14 @@
 |updated_at| datetime| now(), not null|
 
 * category_id references `categories.id`
+
+
+removal notes
+-tags
+-bookmarks
+-role
+-liked
+-followed
+-unfollowed
+
+
