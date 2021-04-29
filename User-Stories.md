@@ -18,16 +18,25 @@ Users
       * When I enter invalid data on the log-up form:
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
- Demo User
-   * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-     * When I'm on either the `/signup` or `/login` pages:
-       * I can click on a Demo User button to log me in and allow me access as a normal user.
-       * So that I can test the site's features and functionality without needing to stop and enter credentials.
+ 
  Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent Medium Difficulty articles.
       *So that I can easily log out to keep my information secure.
 
-Medium Difficulty Articles
+Medium Difficulty Stories
 ---
+*As a logged in user, I want to be able to click on a story in my feed and be brought to that story page.
+  * When I'm on the story page, I want to be able to comment on the story.
+  * When I'm on the story page, I want to be able to like a story.
+  * When I'm on the story page, I want to be able to click on the author and be brought to that author's user page.
+
+User Pages
+---
+    * As a logged-in user, on an author's user page, I want to be able to follow the author.
+    * As a logged-in user, on an author's user page, I want to be able to see the stories an author has written.
+    * When I follow an author, I want their stories present in my feed.
+    * On my OWN user page, I want to see authors I follow and create/delete/edit stories.
+
+    
