@@ -22,20 +22,25 @@
    * `GET /user`
    * `POST /user`
 
-# /Story
+# `/Story`
   ### Story Page
   ## This page will display the story page, including likes and comments.
-    GET /story
-    POST /story
-    PUT /story
-    DELETE /story
+   * `GET /story/:id`
+   * `POST /story`
+   * `PUT /story/:id`
+   * `DELETE /story/:id`
 
+* `/Create-story`
+  ### Create-story page
+  ## This page will allow a user to create a story and publish it.
+   * `GET /create-story`
+   * `POST /create-story`
 
 BONUS
-# /Categories
+# `/Categories`
   ### Categories Page
   ## This page will display the categories page, split up by topics
-    GET /categories
+   * `GET /categories`
 
 
 
