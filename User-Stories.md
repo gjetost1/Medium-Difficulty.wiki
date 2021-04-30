@@ -28,15 +28,55 @@ Users
 Medium Difficulty Stories
 ---
 As a logged in user, I want to be able to click on a story in my feed and be brought to that story page.
-  * When I'm on the story page, I want to be able to comment on the story.
-  * When I'm on the story page, I want to be able to like a story.
-  * When I'm on the story page, I want to be able to click on the author and be brought to that author's user page.
+  * I would like to be able to read the entire story by scrolling down.
+    * So that I can learn about video games.
+
+* When I'm on the `/story` page, I want to be able to comment on the story.
+  * I want my comment to be attached to the story and visible to other users.
+  * I want the ability to edit or delete my comment.
+    * So that I can share my thoughts with other like-minded gamers.
+  
+
+* When I'm on the `/story` page, I want to be able to like a story.
+  * I want my like to be attached to the story and visible to other users.
+  * I want the ability to remove my like.
+    * So that I can show my support for authors of articles.
+
+
+* When I'm on the `/story` page, I want to be able to click on the author and be brought to that author's user page.
+  * I want to be able to see an author's followers and learn more about that author.
+  * I want to be able to follow that author myself.
+    * I also want the option to unfollow that author if I so choose.
+  
 
 User Pages
 ---
-As a logged-in user, on an author's user page, I want to be able to follow the author.
+If I'm not logged in, I'd like to be redirected to a `/signup` page where I can join Medium Difficulty.
+  * I'd like to be able to create my own story by clicking the Create Story button.
+    * The create story button redirects me to the `/create story` page.
+  * As a logged-in user, on another author's user page, I want to be able to follow the author.
   * As a logged-in user, on an author's user page, I want to be able to see the stories an author has written.
   * When I follow an author, I want their stories present in my feed.
-  * On my OWN user page, I want to see authors I follow and create/delete/edit stories.
+  * On my OWN user page, I want to see authors I follow.
 
-    
+Create Story
+---
+I want to be able to publish my own stories on Medium Difficulty.
+  * I want to be able to use categories to let others know what the subject of my story is.
+  * I want to be able to edit and delete my stories after they've been published.
+  * I want my stories to be shown in feed to people who follow me.
+  * I want other users to be able to like and comment on my stories.
+
+Comments
+---
+When I'm on the `/story` page, I want to be able to comment on the story.
+  * I want my comment to be attached to the story and visible to other users.
+  * I want the ability to edit or delete my comment.
+    * So that I can share my thoughts with other like-minded gamers.
+
+Likes
+---
+ When I'm on the `/story` page, I want to be able to like the story.
+  * I want my like to be attached to the story and visible to other users.
+  * I want the ability to remove my like from a story.
+    * So that I can share my thoughts with other like-minded gamers.
