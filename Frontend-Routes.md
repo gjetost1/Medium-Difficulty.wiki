@@ -18,7 +18,7 @@
 
 # `/user/:id`
   ### User Page
-  ## This page will display a user's personal page, including followers.
+  ## This page will display a user's personal page, including followers displayed in number and ordered by most recent.
    * `GET /user`
    * `POST /user`
    * `POST /user/:id/follow`
@@ -26,7 +26,9 @@
 
 # `/story/:id`
   ### Story Page
-  ## This page will display the story page, including likes and comments.
+  ## This page will display the story page, including likes displayed in numbers and likes ordered by most recent liker, comments and ordered by first 
+     most commenter to last commenter.
+
    * `GET /story/:id`
    * `POST /story`
    * `PUT /story/:id`
