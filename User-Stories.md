@@ -7,8 +7,9 @@ Users
      * I would like the website to log me in upon successful completion of the sign-up form.
        * So that I can seamlessly access the site's functionality
 * When I enter invalid data on the sign-up form:
-  * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-  * So that I can try again without needing to refill forms I entered valid data into.
+  * I would like the website to inform me of errors, and repopulate the form with my valid entries (except my password).
+    * So that I can try again without needing to refill forms I entered valid data into.
+
  Log in
    * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
       * When I'm on the `/login` page:
@@ -66,6 +67,7 @@ I want to be able to publish my own stories on Medium Difficulty.
   * I want to be able to edit and delete my stories after they've been published.
   * I want my stories to be shown in feed to people who follow me.
   * I want other users to be able to like and comment on my stories.
+    * That way I can share my views on video games with other gamers on Medium Difficulty.
 
 Comments
 ---
