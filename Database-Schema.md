@@ -1,7 +1,8 @@
 ![Medium Difficulty](https://user-images.githubusercontent.com/77173456/116726351-017ca080-a998-11eb-9721-a8967008a1c7.png)
 
 ### SCHEMA
-
+### Notes
+* profileImage varchar limit is a placeholder not final.
 
 ### users
 |column name    | data type          | constraints  |
