@@ -21,6 +21,8 @@
   ## This page will display a user's personal page, including followers.
    * `GET /user`
    * `POST /user`
+   * `POST /user/:id/follow`
+   * `DELETE /user/:id/follow`
 
 # `/story/:id`
   ### Story Page
@@ -29,6 +31,10 @@
    * `POST /story`
    * `PUT /story/:id`
    * `DELETE /story/:id`
+   * `POST /story/:id/comment/`
+   * `DELETE /story/:id/comment/:id`
+   * `POST /story/:id/likes/`
+   * `DELETE /story/:id/likes/:id`
 
 # `/create-story`
   ### Create-story page
