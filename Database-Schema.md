@@ -117,12 +117,12 @@
 
 
 removal notes
--tags
--bookmarks
--role
--liked
--followed
--unfollowed
-+ commentId to like
+-tags TABLE
+-bookmarks TABLE
+-role FROM USERS
+-liked FROM STORIES
+-followedDate FROM FOLLOWERS
+-unfollowedDate FROM FOLLOWERS
++ commentId TO LIKES
 
 
