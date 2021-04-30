@@ -62,12 +62,13 @@ If I'm not logged in, I'd like to be redirected to a `/signup` page where I can 
 
 Create Story
 ---
-I want to be able to publish my own stories on Medium Difficulty.
-  * I want to be able to use categories to let others know what the subject of my story is.
-  * I want to be able to edit and delete my stories after they've been published.
-  * I want my stories to be shown in feed to people who follow me.
-  * I want other users to be able to like and comment on my stories.
-    * That way I can share my views on video games with other gamers on Medium Difficulty.
+As a logged in user on my `/user` page, I want to be able to click a create story button.
+  * I want to be able to publish my own stories on Medium Difficulty.
+    * I want to be able to use categories to let others know what the subject of my story is.
+    * I want to be able to edit and delete my stories after they've been published.
+    * I want my stories to be shown in feed to people who follow me.
+    * I want other users to be able to like and comment on my stories.
+      * That way I can share my views on video games with other gamers on Medium Difficulty.
 
 Comments
 ---
@@ -82,3 +83,14 @@ Likes
   * I want my like to be attached to the story and visible to other users.
   * I want the ability to remove my like from a story.
     * So that I can share my thoughts with other like-minded gamers.
+
+
+BONUS
+---
+   * Topic/Categories
+     * I would like to be able to select topics that I'm interested in.
+     * The topics I select should determine the stories that populate my feed.
+       * So that I can customize my experience on Medium Difficulty.
+
+
+
