@@ -10,19 +10,19 @@
    * `GET /signup`
    * `POST /signup`
 
-# `/Home`
+# `/`
   ### Home Page
   ## This page will display the splash page, including a feed.
   ## The feed will display 6 top most recommended topics, 6 trending topics, 2 recommended topics and infinite scroll showing more topics.
    * `GET /home`
 
-# `/User`
+# `/user/:id`
   ### User Page
   ## This page will display a user's personal page, including followers.
    * `GET /user`
    * `POST /user`
 
-# `/Story`
+# `/story/:id`
   ### Story Page
   ## This page will display the story page, including likes and comments.
    * `GET /story/:id`
@@ -30,7 +30,7 @@
    * `PUT /story/:id`
    * `DELETE /story/:id`
 
-* `/Create-story`
+# `/create-story`
   ### Create-story page
   ## This page will allow a user to create a story and publish it.
    * `GET /create-story`
