@@ -1,25 +1,26 @@
-# /Login
+# `/Login`
   ### Log in Page
   ## This page will display a form where an existing user can log in.
-    GET /login
-    POST /login
+    * `GET /login`
+    * `POST /login`
 
-# /Signup 
+# `/Signup`
   ### Sign up Page
   ## This page will display a form where a new user can sign in.
-    GET /signup
-    POST /signup
+   * `GET /signup`
+   * `POST /signup`
 
-# /Home
+# `/Home`
   ### Home Page
   ## This page will display the splash page, including a feed.
-    GET /home
+  ## The feed will display 6 top most recommended topics, 6 trending topics, 2 recommended topics and infinite scroll showing more topics.
+   * `GET /home`
 
-# /User
+# `/User`
   ### User Page
   ## This page will display a user's personal page, including followers.
-    GET /user
-    POST /user
+   * `GET /user`
+   * `POST /user`
 
 # /Story
   ### Story Page
