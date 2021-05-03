@@ -1,5 +1,5 @@
+![Medium Difficulty (4)](https://user-images.githubusercontent.com/73906585/116932180-8f21ef80-ac27-11eb-8a0c-244b1de8a03a.png)
 
-![Medium Difficulty (3)](https://user-images.githubusercontent.com/73906585/116930937-048cc080-ac26-11eb-9335-e5c130244f5b.png)
 
 ### SCHEMA
 ### Notes
