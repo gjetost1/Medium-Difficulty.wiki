@@ -4,6 +4,10 @@
 ### Notes
 * profileImage varchar limit is a placeholder not final.
 
+--### Update:
+  5/3/2021
+  * added column property storyImage text to stories table.
+
 ### users
 |column name    | data type          | constraints  |
 | ------------- |:-------------:| -----:|
@@ -22,6 +26,7 @@
 |title| varchar(30)| not null|
 |story| text| not null|
 |liked| int||
+|storyImage| text||
 |views|int||
 |author_id| int| not null|
 |created_at| datetime| now(), not null|
