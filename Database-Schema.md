@@ -15,7 +15,7 @@
 | username     | varchar(20)    |   not null |
 | hashedPassword | varbinary   |    not null |
 |email | varchar(320) | not null, unique|
-|profileImage| varchar(50)| |
+|profileImage| varchar(200)| |
 |created_at| datetime| now(), not null|
 |updated_at| datetime| now(), not null|
 
