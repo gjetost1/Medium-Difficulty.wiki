@@ -34,7 +34,7 @@
 
 * author_id references `users.id`
 
-### folowers
+### followers
 |column name| data type| constraints|
 |-------|-------|------|
 | id    | int | primary key, auto increment|
