@@ -62,20 +62,29 @@
 * user_id references `users.id`
 * story_id references `stories.id`
 
-### likes
+### storylikes
 |column name| data type| constraints|
 |-------|-------|------|
 | id    | int | primary key, auto increment|
 |user_id| int| not null|
-|commentable_id| int| |
-|commentable_type|varchar| |
+|story_id| int| not null |
 |created_at| datetime| now(), not null|
 |updated_at| datetime| now(), not null|
 
 * user_id references `users.id`
 * story_id references `stories.id`
-* comment_id references `comments.id`
 
+
+### commentlikes
+|column name| data type| constraints|
+|-------|-------|------|
+| id    | int | primary key, auto increment|
+|user_id| int| not null|
+|comment_id| int| not null |
+|created_at| datetime| now(), not null|
+|updated_at| datetime| now(), not null|
+* user_id references `users.id`
+* comment_id references `comments.id`
 
 # Bonuses
 
