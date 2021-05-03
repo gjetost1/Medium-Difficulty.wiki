@@ -1,3 +1,6 @@
+-autoincrement all model id's
+
+
 -Seeder
   - 3 users
     - 3 stories
