@@ -65,14 +65,14 @@
 |-------|-------|------|
 | id    | int | primary key, auto increment|
 |user_id| int| not null|
-|stories_id| int| |
-|comment_id|int| |
+|commentable_id| int| |
+|commentable_type|varchar| |
 |created_at| datetime| now(), not null|
 |updated_at| datetime| now(), not null|
 
 * user_id references `users.id`
-* story_idreferences `stories.id`
-* comment_i dreferences `comments.id`
+* story_id references `stories.id`
+* comment_id references `comments.id`
 
 
 # Bonuses
