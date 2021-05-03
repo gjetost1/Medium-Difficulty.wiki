@@ -24,7 +24,7 @@
 
 # `/Story/:id`
   ### Story Page
-  ###### This page will display the story page, including author name and story content. All users will be able to see likes displayed in numbers and likes ordered by most recent liker, comments and ordered by first-most commenter to last commenter. Logged-in users will be able to see and edit their own comments and likes.
+  ###### This page will display the story page, including author name and story content. All users will be able to see likes displayed in numbers and likes ordered by most recent liker, comments and ordered by first-most commenter to last commenter. Logged-in users will be able to see and edit their own comments and likes. Authors are able to edit their owned story details from this page.
 
    * `GET /story/:id`
    * `PUT /story/:id`
@@ -36,14 +36,14 @@
 
 # `/Create-story`
   ### Create Story Page
-  ###### This page will allow a user to create a story and publish it.
+  ###### This page will allow a logged-in user to create a story and publish it. Logged in user will input story title, story content, and accompanying image url, which will be available to other users when published. 
    * `GET /create-story`
    * `POST /create-story`
 
 BONUS
 # `/Categories`
   ### Categories Page
-  ###### This page will display the categories page, split up by topics
+  ###### This page will display the categories page, split up by topics. Logged in users can click on topics to add them to followed topics, which will determine how a user's feed is populated. 
    * `GET /categories`
 
 
