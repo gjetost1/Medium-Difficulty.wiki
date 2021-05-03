@@ -1,4 +1,45 @@
-('are there any private settings on Medium that disable non-followers from viewing')
-('filter capabilities')
- # if user gains popularity and is displayed on main page, what text will be implemented into small excerpt
- # should users have unlimited freedom in articles they publish such as topics/language type/ explicit content/ etc...
+-Seeder
+  - 3 users
+    - 3 stories
+      - 3 comments
+      - 3 likes on likes
+      - 3 likes on stories
+      - followers/following
+       
+-Assets
+  - story image
+  - profile image
+
+-v alidators for views
+
+  -Views folder
+  - Login
+  - Signup
+  - /
+  - Profile
+    -User?
+
+  - Stories
+  - Create
+
+
+-CSS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+########('are there any private settings on Medium that disable non-followers from viewing')
+########('filter capabilities')
+ ######## if user gains popularity and is displayed on main page, what text will be implemented into small excerpt
+ ######## should users have unlimited freedom in articles they publish such as topics/language type/ explicit content/ etc...
