@@ -10,7 +10,9 @@
   - story image
   - profile image
 
--v alidators for views
+
+-validators for views
+  -session authentication
 
   -Views folder
   - Login
