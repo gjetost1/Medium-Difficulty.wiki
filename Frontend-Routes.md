@@ -1,8 +1,8 @@
 # `/Login`
   ### Log in Page
   ######   This page will display a form where an existing user can log in, allowing them to access their personal page and information. Logging in allows users full access to Medium Difficulty, including following, likes, and comments.
-    * `GET /login`
-    * `POST /login`
+   * `GET /login`
+   * `POST /login`
 
 # `/Signup`
   ### Sign up Page
@@ -24,7 +24,7 @@
 
 # `/Story/:id`
   ### Story Page
-  ###### This page will display the story page, including author name and story content. All users will be able to see likes displayed in numbers and likes ordered by most recent liker, comments and ordered by first-most commenter to last commenter. Logged-in users will be able to see and edit their own comments and likes. Authors are able to edit their owned story details from this page.
+  ###### This page will display the story page, including author name and story content. All users will be able to see likes displayed in numbers and likes ordered by most recent liker, comments and ordered by first-most commenter to last commenter. Logged-in users will be able to see a comment button that will enable logged in users to comment, an edit comment button that will enable a logged in user to edit their own comments and a like button on story and comment that will allow logged in users to like a story or a comment and a unlike button that appears if a logged in user liked a story or comment which allows logged in users to unlike story/comment. Authors/logged in users who have published a story would be able to see an edit button on the story they published allowing them to edit their story.
 
    * `GET /story/:id`
    * `PUT /story/:id`
@@ -36,7 +36,7 @@
 
 # `/Create-story`
   ### Create Story Page
-  ###### This page will allow a logged-in user to create a story and publish it. Logged in user will input story title, story content, and accompanying image url, which will be available to other users when published. 
+  ###### This page will allow a logged-in user to create a story and publish it. Logged in user will input story title, story content, and accompanying image url, which will be available to other users when published.
    * `GET /create-story`
    * `POST /create-story`
 
