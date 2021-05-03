@@ -38,13 +38,13 @@
 |column name| data type| constraints|
 |-------|-------|------|
 | id    | int | primary key, auto increment|
-| follower_userid| int| not null|
-| following_userid| int| not null|
+| follower_user_id| int| not null|
+| following_user_id| int| not null|
 |created_at| datetime| now(), not null|
 |updated_at| datetime| now(), not null|
 
-* follower_userid references `users.id`
-* folowing_userid references `users.id`
+* follower_user_id references `users.id`
+* folowing_user_id references `users.id`
 
 ### comments
 |column name| data type| constraints|
