@@ -3,6 +3,9 @@
 #h1
  * class='home__h1'
 
+#h3
+ * class="home__h3"
+
 #p
  * class='home__p'
 
