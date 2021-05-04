@@ -1,3 +1,18 @@
+### Home
+
+#h1
+ * class='h1__home'
+
+#p
+ * class='p__home'
+
+#form
+ * class="form__home"
+
+#button form
+ * class="form__button__submit__home"
+ 
+
 ### Signup
 
 #h1
@@ -6,20 +21,20 @@
 #Form
  * class="form__signup"
 
-#label
+#label form
  * class="form__label__signup__username"
  * class="form__label__signup__email"
  * class="form__label__signup__password"
  * class="form__label__signup__confirmpassword"
 
-#input
+#input form
  * class="form__input__signup__username"
  * class="form__input__signup__email"
  * class="form__input__signup__password"
  * class="form__input__signup__confirmpassword"
 
-#button
- * class="form__button__signup__submit"
+#button form submit
+ * class="form__button__submit__signup"
 
 #div errors
  * class="div__errors__signup"
@@ -33,16 +48,16 @@
 #form
  * class="form__login"
 
-#label
+#label form
  * class="form__label__login__useridentification"
  * class="form__label__login__password"
 
-#input
+#input form
  * class="form__input__login__useridentification"
  * class="form__input__login__password"
 
-#button
- * class="form__button__login__submit"
+#button form submit
+ * class="form__button__submit__login"
 
 #div errors
  * class="div__errors__login"
