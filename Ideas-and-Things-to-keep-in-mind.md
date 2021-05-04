@@ -24,6 +24,7 @@
 
   -Views folder
   -Nav bar
+    - Home/About Me/Contact/User Profile
   - Login
   - Signup
   - /
