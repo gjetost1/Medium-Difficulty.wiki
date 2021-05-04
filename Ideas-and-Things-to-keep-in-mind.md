@@ -3,6 +3,7 @@
 -Wiki
   - sub frontend route under create story for EDIT
   - add liked to like
+  - add varchar(100) limit for story
 
 
 -Seeder
