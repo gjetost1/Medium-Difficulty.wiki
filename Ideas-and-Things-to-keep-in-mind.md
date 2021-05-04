@@ -34,14 +34,14 @@
 
 -CSS
  
-prim
-red: hex d3254a
-green: hex 98bd7a
-gray: d0d1c9
+#####prim
+-red: hex d3254a
+-green: hex 98bd7a
+-gray: d0d1c9
 
-sec
-blue: hex 33addc
-yellow: ffb426
+#####sec
+-blue: hex 33addc
+-yellow: ffb426
 
 
 
