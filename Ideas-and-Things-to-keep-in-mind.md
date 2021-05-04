@@ -6,7 +6,7 @@
   - add varchar(100) limit for story
 
 
--Seeder
+-Seeder // Could use more seeders
   - 3 users
     - 3 stories
       - 3 comments
@@ -14,22 +14,22 @@
       - 3 likes on stories
       - followers/following
        
--Assets
+-Assets // For now its just file structures
   - story image
   - profile image
 
 
--validators for views
+-validators for views // Validators for views
   -session authentication
 
   -Views folder
   -Nav bar
-    - Home/About Me/Contact/User Profile
-  - Login
-  - Signup
+    - Home/About Me/Contact/User Profile // Noah 
+  - Login // Alex
+  - Signup // Alex
   - /
   - Profile
-    -User?
+    -User? // Noah
 
   - Stories
   - Create
