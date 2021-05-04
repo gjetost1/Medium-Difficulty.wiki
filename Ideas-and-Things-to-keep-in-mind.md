@@ -2,6 +2,7 @@
 
 -Wiki
   - sub frontend route under create story for EDIT
+  - add liked to like
 
 
 -Seeder
