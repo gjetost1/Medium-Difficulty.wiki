@@ -1,4 +1,4 @@
-![Medium Difficulty (6)](https://user-images.githubusercontent.com/73906585/116939216-964dfb00-ac31-11eb-8afc-2e672280133f.png)
+![Medium Difficulty (6)](https://user-images.githubusercontent.com/77173456/117025210-912f9100-acaf-11eb-9513-77d3f002b4d9.png)
 
 ### SCHEMA
 ### Notes
@@ -16,8 +16,8 @@
 | hashedPassword | varbinary   |    not null |
 |email | varchar(320) | not null, unique|
 |profileImage| varchar(200)| |
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 ### stories
 |column name| data type| constraints|
@@ -29,8 +29,8 @@
 |storyImage| text||
 |views|int||
 |author_id| int| not null|
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 * author_id references `users.id`
 
@@ -40,8 +40,8 @@
 | id    | int | primary key, auto increment|
 | follower_user_id| int| not null|
 | following_user_id| int| not null|
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 * follower_user_id references `users.id`
 * folowing_user_id references `users.id`
@@ -54,8 +54,8 @@
 |edited| boolean||
 |user_id| int| not null|
 |story_id|int| not null|
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 * user_id references `users.id`
 * story_id references `stories.id`
@@ -66,8 +66,8 @@
 | id    | int | primary key, auto increment|
 |user_id| int| not null|
 |story_id| int| not null |
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 * user_id references `users.id`
 * story_id references `stories.id`
@@ -79,8 +79,8 @@
 | id    | int | primary key, auto increment|
 |user_id| int| not null|
 |comment_id| int| not null |
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 * user_id references `users.id`
 * comment_id references `comments.id`
 
@@ -94,8 +94,8 @@
 | id    | int | primary key, auto increment|
 |stories_id| int| not null|
 |topics_id| int| not null|
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 * stories_id references `stories.id`
 * topics_id references `topics.id`
@@ -105,8 +105,8 @@
 |-------|-------|------|
 | id    | int | primary key, auto increment|
 |category| varchar(30)||
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 ### bookmarks
 |column name| data type| constraints|
@@ -114,8 +114,8 @@
 | id    | int | primary key, auto increment|
 |user_id| int| not null|
 |stories_id| int| not null|
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 * user_id references `user.id`
 * stories_id references `stories.id`
@@ -126,8 +126,8 @@
 | id    | int | primary key, auto increment|
 |topic| varchar(30||
 |category_id| int||
-|created_at| datetime| now(), not null|
-|updated_at| datetime| now(), not null|
+|createdAt| datetime| now(), not null|
+|updatedAt| datetime| now(), not null|
 
 * category_id references `categories.id`
 
