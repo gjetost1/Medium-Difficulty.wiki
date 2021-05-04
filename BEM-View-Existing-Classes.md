@@ -6,6 +6,9 @@
 #p
  * class='home__p'
 
+#p user
+ * class='home__user__p'
+
 #form
  * class="home__form"
 
