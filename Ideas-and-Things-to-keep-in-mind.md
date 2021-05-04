@@ -31,8 +31,8 @@
   - Profile
     -User? // Noah
 
-  - Stories
-  - Create
+  - Stories // Dan
+ 
   - Create-Stories /// Dan
 
 -CSS
