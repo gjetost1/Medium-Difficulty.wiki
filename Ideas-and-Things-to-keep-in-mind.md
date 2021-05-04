@@ -23,6 +23,7 @@
   -session authentication
 
   -Views folder
+  -Nav bar
   - Login
   - Signup
   - /
