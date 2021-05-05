@@ -40,13 +40,13 @@
 prim
 ---
 -red: hex d3254a
--green: hex 98bd7a
+-green: hex deeee3
 -gray: d0d1c9
 
 sec
 ---
--blue: hex 33addc
--yellow: ffb426
+-blue: hex 1fa7db
+-yellow: f9ac1e
 
 
 
