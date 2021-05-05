@@ -11,4 +11,4 @@
 # Story
 ![Story](https://i.imgur.com/A5vlgeX.jpeg)
 # raw
-![Raw](https://i.imgur.com/VbyKGHl.jpg)
+![Raw](https://i.imgur.com/ZhBlFqN.jpeg)
