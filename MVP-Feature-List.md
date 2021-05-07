@@ -25,7 +25,6 @@ Features to be implemented:
 
 * Create story page allows user to:
   * Create(write)story 
-  * Use tags to categorize article 
   * Publish(redirects user to story page) 'purgatory page'.
 
 * Story page allows user(owner) to:
@@ -35,7 +34,6 @@ Features to be implemented:
   * Publish
 
 * Stories will have a user(owner).
-* Stories will have category tags.
 * Published stories will have unique URL.
 
 ### 3.Like stories
