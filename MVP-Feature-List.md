@@ -60,14 +60,12 @@ Features to be implemented:
 
 
 ### 5. Shows feeds
-* Feed is populated by number of likes, number of comments. 
-  * Population pulled from followed AUTHORS and followed topics.
-    * Followed Authors
-    * Followed Topics (single or multiple)
-* Feeds can be sorted by:
- * Popularity (Likes, comments, views)
-    * Views are determined by user story access.
-  * Trending (recently published stories)
+* Feed is populated by authors a user follows. 
+  * Population pulled from followed AUTHORS 
+    
+* Feed is sorted by date.
+ 
+    
 
 ### 6. Comments
 *  Clicking comment button opens comment sidebar.
