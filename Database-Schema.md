@@ -67,14 +67,3 @@
 * story_id references `stories.id`
 
 
-### commentlikes
-|column name| data type| constraints|
-|-------|-------|------|
-| id    | int | primary key, auto increment|
-|user_id| int| not null|
-|comment_id| int| not null |
-|createdAt| datetime| now(), not null|
-|updatedAt| datetime| now(), not null|
-* user_id references `users.id`
-* comment_id references `comments.id`
-
