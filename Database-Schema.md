@@ -1,12 +1,6 @@
-![Medium Difficulty (6)](https://user-images.githubusercontent.com/77173456/117025210-912f9100-acaf-11eb-9513-77d3f002b4d9.png)
+![Medium Difficulty (7)](https://user-images.githubusercontent.com/73906585/117517655-4b4e2380-af62-11eb-8a7e-96b7ed95e926.png)
 
 ### SCHEMA
-### Notes
-* profileImage varchar limit is a placeholder not final.
-
---### Update:
-  5/3/2021
-  * added column property storyImage text to stories table.
 
 ### users
 |column name    | data type          | constraints  |
@@ -83,51 +77,4 @@
 |updatedAt| datetime| now(), not null|
 * user_id references `users.id`
 * comment_id references `comments.id`
-
-# Bonuses
-
-![Medium Difficulty](https://user-images.githubusercontent.com/77173456/116726472-2cff8b00-a998-11eb-96f8-29d311ee4c45.png)
-
-### tags
-|column name| data type| constraints|
-|-------|-------|------|
-| id    | int | primary key, auto increment|
-|stories_id| int| not null|
-|topics_id| int| not null|
-|createdAt| datetime| now(), not null|
-|updatedAt| datetime| now(), not null|
-
-* stories_id references `stories.id`
-* topics_id references `topics.id`
-
-### categories
-|column name| data type| constraints|
-|-------|-------|------|
-| id    | int | primary key, auto increment|
-|category| varchar(30)||
-|createdAt| datetime| now(), not null|
-|updatedAt| datetime| now(), not null|
-
-### bookmarks
-|column name| data type| constraints|
-|-------|-------|------|
-| id    | int | primary key, auto increment|
-|user_id| int| not null|
-|stories_id| int| not null|
-|createdAt| datetime| now(), not null|
-|updatedAt| datetime| now(), not null|
-
-* user_id references `user.id`
-* stories_id references `stories.id`
-
-### topics
-|column name| data type| constraints|
-|-------|-------|------|
-| id    | int | primary key, auto increment|
-|topic| varchar(30||
-|category_id| int||
-|createdAt| datetime| now(), not null|
-|updatedAt| datetime| now(), not null|
-
-* category_id references `categories.id`
 
